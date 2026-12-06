@@ -1,34 +1,72 @@
-![MasterHead](https://github.com/CodedByYash/CodedByYash/blob/main/11.jpeg)
-<h1 align="center">Hi 👋, I'm Yash Gawade</h1>
-<h3 align="center">Building scalable apps with MERN | Learning AI & ML | Passionate about Data Science and MERN stack development</h3>
-<image align="right" alt="Coding" width="400" src="https://images.playground.com/e25be6c1adfd4f42a89104ad8d2db59f.jpeg">
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img alt="Yash Gawade, Full-Stack Developer" src="assets/header-light.svg" width="100%">
+  </picture>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codedbyyash&label=Profile%20views&color=0e75b6&style=flat" alt="codedbyyash" /> </p>
+## About
 
-<p align="left"> <a href="https://twitter.com/@y_ash_tweets" target="blank"><img src="https://img.shields.io/twitter/follow/@y_ash_tweets?logo=twitter&style=for-the-badge" alt="@y_ash_tweets" /></a> </p>
+I am a full-stack developer with a B.E. in Artificial Intelligence and Data Science (2025). My work centres on TypeScript applications built with Next.js and Node.js, with a growing focus on integrating AI systems into real products through the Model Context Protocol (MCP). I have prior experience as a Cloud Engineer intern working on AWS infrastructure, and I hold certifications in ML/MLOps and in data structures and algorithms with Java.
 
-- 🔭 I’m currently working on **MERN Stack, AI&ML**
+## Current Focus
 
-- 🌱 I’m currently learning MERN stack, AI&ML **React, Express.js**
+- **StockPilot**: hardening the inventory platform (concurrency safety, atomic order writes, CI) and documenting its architecture.
+- **Portfolio website**: building out the Components, Blocks and Blog sections.
+- **Taskito**: a full interface redesign of the task management application.
+- **Writing**: a five-part series on applied AI engineering, published on my blog.
 
-- 🤝 I’m looking for help with **MERN Stack, AI&ML**
+## Selected Work
 
-- 💬 Ask me about **DSA, AI, ML, Deep learning**
+| Project | Description | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| **StockPilot** | Full-stack inventory management system with a transactional stock ledger, JWT authentication, purchase and sales orders, and demand forecasting. Installable as a PWA. Includes an MCP server that exposes inventory operations to AI assistants. | Next.js, Tailwind CSS, Node.js, Express, TypeScript, MongoDB | [Repository](https://github.com/CodedByYash/StockPilot) · [Web](https://stock-pilot-uyly.vercel.app/dashboard) · [API](https://stock-pilot-two-alpha.vercel.app/) · [MCP server](https://stockpilot-mcp-server.vercel.app/) |
+| **Inventory MCP Server** | Model Context Protocol server that lets AI assistants query and act on inventory data through typed tools. | TypeScript, MCP | [Repository](https://github.com/CodedByYash/Inventory-management-mcp) |
+| **Community App** | Real-time collaboration platform with text, audio and video channels, role-based access control, invite links and file attachments. | Next.js, Socket.io, Prisma, MySQL, Clerk, Tailwind CSS | [Repository](https://github.com/CodedByYash/team-chat-tutorial) · [Live](https://team-chat-tutorial-o8d7.onrender.com) |
+| **Taskito** | Task management application with Google and GitHub sign-in. Interface redesign in progress. | Next.js, TypeScript, Prisma, PostgreSQL, NextAuth | [Repository](https://github.com/CodedByYash/todo-app-v2.0) · [Live](https://todo-app-v2-0-one.vercel.app) |
+| **Portfolio** | Personal site with an animated interface, a component library, design blocks and a blog. | Next.js, Tailwind CSS, Motion | [Repository](https://github.com/CodedByYash/yashgawade.com) · [Live](https://yashgawade-com.vercel.app) |
 
-- 📫 How to reach me **gawadeyash0@gmail.com**
+## Technical Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@y_ash_tweets" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@y_ash_tweets" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/yash gawade" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yash gawade" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/yashg0711" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yashg0711" height="30" width="40" /></a>
-</p>
+| Area | Technologies |
+| :-- | :-- |
+| Languages | TypeScript, JavaScript, Java, Python |
+| Frontend | React, Next.js, Tailwind CSS, Motion |
+| Backend | Node.js, Express |
+| Data | MongoDB, PostgreSQL, Prisma |
+| Cloud and tooling | AWS, Vercel, Git, GitHub Actions |
+| AI engineering | Model Context Protocol, prompt engineering, ML/MLOps fundamentals |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## GitHub Analysis
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=codedbyyash&show_icons=true&locale=en&layout=compact" alt="codedbyyash" /></p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-analysis-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-analysis-light.svg">
+    <img alt="GitHub activity summary: repository count, language distribution and repositories created per year" src="assets/github-analysis-light.svg" width="100%">
+  </picture>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=codedbyyash&show_icons=true&locale=en" alt="codedbyyash" /></p>
+The chart above is generated from public repository data by a scheduled workflow in this repository ([`scripts/generate-stats.mjs`](scripts/generate-stats.mjs)) and refreshes weekly. The shift from small practice projects in 2024 and 2025 to deployed, documented products in 2026 is the main trend it shows.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=codedbyyash&" alt="codedbyyash" /></p>
+## Writing
+
+**From Prompts to Protocols** is a five-part series on applied AI engineering for beginner and intermediate engineers, published on [my blog](https://yashgawade-com.vercel.app/blog).
+
+1. Prompt engineering: fundamentals
+2. Prompt engineering: advanced techniques
+3. Model Context Protocol: architecture, components and a worked example
+4. AI harness engineering: building your own harness
+5. Reverse engineering with [REA](https://github.com/morluto/rea): learning by studying existing products
+
+## Connect
+
+| | |
+| :-- | :-- |
+| Portfolio | [yashgawade-com.vercel.app](https://yashgawade-com.vercel.app) |
+| LinkedIn | [yash-gawade](https://www.linkedin.com/in/yash-gawade-1b4560250) |
+| X | [@Y_ash_tweets](https://x.com/Y_ash_tweets) |
+| YouTube | [@Y_ash_yt](https://www.youtube.com/@Y_ash_yt) |
+| LeetCode | [YashG0711](https://leetcode.com/u/YashG0711/) |
+| Email | [gawadeyash0@gmail.com](mailto:gawadeyash0@gmail.com) |

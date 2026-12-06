@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-labelledby="t">
+<title id="t">Yash Gawade, Full-Stack Developer</title>
+<defs>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8c959f"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+<mask id="m"><rect x="440" y="0" width="400" height="190" fill="url(#fade)"/></mask>
+</defs>
+<rect x="0.5" y="0.5" width="839" height="189" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="440" y="1" width="399" height="188" fill="url(#dots)" opacity="0.55" mask="url(#m)"/>
+<rect x="36" y="42" width="4" height="106" rx="2" fill="#0969da"/>
+<text x="56" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#1f2328" letter-spacing="-0.5">Yash Gawade</text>
+<text x="56" y="114" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#0969da">Full-Stack Developer</text>
+<text x="56" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">Building production web applications and AI integrations with TypeScript, Next.js and Node.js.</text>
+<text x="56" y="164" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">B.E. Artificial Intelligence and Data Science  |  AWS cloud engineering experience  |  MCP and applied AI</text>
+</svg>
