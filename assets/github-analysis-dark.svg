@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="380" viewBox="0 0 840 380" role="img" aria-labelledby="t d">
 <title id="t">GitHub activity summary for CodedByYash</title>
-<desc id="d">32 original repositories, 4 updated in the last 90 days, most used language TypeScript.</desc>
+<desc id="d">32 original repositories, 5 updated in the last 90 days, most used language TypeScript.</desc>
 <rect x="0.5" y="0.5" width="839" height="379" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="28" y="38" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">GitHub activity summary</text>
 <text x="28" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Generated from public repository data (original repositories, forks excluded). Updated 2026-12-06.</text>
@@ -8,25 +8,25 @@
 <text x="44" y="111" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">32</text>
 <text x="44" y="134" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Original repositories</text>
 <rect x="294" y="78" width="250" height="72" rx="8" fill="#161b22" stroke="#30363d"/>
-<text x="310" y="111" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">4</text>
+<text x="310" y="111" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">5</text>
 <text x="310" y="134" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Updated in the last 90 days</text>
 <rect x="560" y="78" width="250" height="72" rx="8" fill="#161b22" stroke="#30363d"/>
 <text x="576" y="111" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#e6edf3">TypeScript</text>
-<text x="576" y="134" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Primary language of 61% of repositories</text>
+<text x="576" y="134" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Primary language of 59% of repositories</text>
 <text x="28" y="188" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Languages</text>
 <text x="28" y="204" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Primary language per repository</text>
 <text x="28" y="235" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">TypeScript</text>
 <rect x="130" y="224" width="210" height="14" rx="3" fill="#21262d"/>
 <rect x="130" y="224" width="210" height="14" rx="3" fill="#58a6ff"/>
-<text x="350" y="235" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">17 (61%)</text>
+<text x="350" y="235" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">17 (59%)</text>
 <text x="28" y="257" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">JavaScript</text>
 <rect x="130" y="246" width="210" height="14" rx="3" fill="#21262d"/>
-<rect x="130" y="246" width="49" height="14" rx="3" fill="#6e7681"/>
-<text x="350" y="257" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">4 (14%)</text>
+<rect x="130" y="246" width="62" height="14" rx="3" fill="#6e7681"/>
+<text x="350" y="257" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">5 (17%)</text>
 <text x="28" y="279" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Jupyter Notebook</text>
 <rect x="130" y="268" width="210" height="14" rx="3" fill="#21262d"/>
 <rect x="130" y="268" width="37" height="14" rx="3" fill="#6e7681"/>
-<text x="350" y="279" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">3 (11%)</text>
+<text x="350" y="279" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">3 (10%)</text>
 <text x="28" y="301" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">HTML</text>
 <rect x="130" y="290" width="210" height="14" rx="3" fill="#21262d"/>
 <rect x="130" y="290" width="25" height="14" rx="3" fill="#6e7681"/>
@@ -34,11 +34,11 @@
 <text x="28" y="323" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">CSS</text>
 <rect x="130" y="312" width="210" height="14" rx="3" fill="#21262d"/>
 <rect x="130" y="312" width="12" height="14" rx="3" fill="#6e7681"/>
-<text x="350" y="323" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">1 (4%)</text>
+<text x="350" y="323" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">1 (3%)</text>
 <text x="28" y="345" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#e6edf3">Java</text>
 <rect x="130" y="334" width="210" height="14" rx="3" fill="#21262d"/>
 <rect x="130" y="334" width="12" height="14" rx="3" fill="#6e7681"/>
-<text x="350" y="345" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">1 (4%)</text>
+<text x="350" y="345" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">1 (3%)</text>
 <text x="450" y="188" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Repositories created per year</text>
 <text x="450" y="204" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">2026 is year to date</text>
 <line x1="450" y1="346" x2="812" y2="346" stroke="#30363d"/>
